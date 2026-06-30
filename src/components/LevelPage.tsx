@@ -168,6 +168,35 @@ export default function LevelPage({
               <Inventory inventory={level.inventory} />
             </SectionCard>
 
+            {level.pitfalls && level.pitfalls.length > 0 && (
+              <SectionCard icon="🆘" title="Tu bloques ?" accent="amber">
+                <p className="mb-3 text-sm text-ink-dim">
+                  Les galères que tout le monde rencontre sur ce niveau (repérées dans la communauté
+                  Jungle/DnB) et comment les débloquer. Un boss coriace, ça se contourne. 💪
+                </p>
+                <div className="flex flex-col gap-2">
+                  {level.pitfalls.map((p, i) => (
+                    <details
+                      key={i}
+                      className="group rounded-xl border border-line bg-base/50 [&[open]]:border-neon-amber/40"
+                    >
+                      <summary className="flex cursor-pointer list-none items-start gap-2 p-3 marker:hidden">
+                        <span aria-hidden="true" className="pt-0.5">😵</span>
+                        <span className="flex-1 text-sm font-semibold text-ink">{p.problem}</span>
+                        <span className="chev pt-0.5 text-neon-amber transition-transform group-open:rotate-90">
+                          ▶
+                        </span>
+                      </summary>
+                      <div className="flex items-start gap-2 border-t border-line px-3 py-3">
+                        <span aria-hidden="true" className="pt-0.5 text-neon-green">✅</span>
+                        <p className="flex-1 text-sm leading-relaxed text-ink-dim">{p.fix}</p>
+                      </div>
+                    </details>
+                  ))}
+                </div>
+              </SectionCard>
+            )}
+
             {level.bossFight && (
               <SectionCard icon="👾" title="Boss Fight" accent="magenta">
                 <div

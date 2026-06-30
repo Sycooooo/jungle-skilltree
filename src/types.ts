@@ -10,6 +10,12 @@ export type Inventory = {
   resources: string[]
 }
 
+/** Galère récurrente (issue des forums/communauté) + sa parade. */
+export type Pitfall = {
+  problem: string
+  fix: string
+}
+
 export type Level = {
   id: string
   number: number | '∞'
@@ -21,6 +27,7 @@ export type Level = {
   listening: Listening[]
   mainQuest: string
   inventory: Inventory
+  pitfalls?: Pitfall[]
   bossFight?: string
   isFinalNode: boolean
 }

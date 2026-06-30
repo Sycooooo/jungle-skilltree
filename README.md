@@ -35,7 +35,10 @@ Pour ajouter/éditer un niveau, modifie ce fichier — le site se met à jour au
 
 - `meta` : titre, prologue (les 4 lois), annexe plugins.
 - `levels[]` : un objet par nœud (`concept`, `lore` en Markdown, `listening`, `mainQuest`,
-  `inventory`, `bossFight`). Le nœud final New Game+ a `isFinalNode: true` et pas de `bossFight`.
+  `inventory`, `pitfalls`, `bossFight`). Le nœud final New Game+ a `isFinalNode: true` et pas de `bossFight`.
+- `pitfalls[]` : les galères récurrentes de débutants (repérées sur Reddit r/DnB / r/jungle,
+  Dogs on Acid, KVR, Gearspace, tutos YouTube) + leur parade FL Studio. Affichées dans la
+  section « 🆘 Tu bloques ? » de chaque niveau pour lisser la courbe d'apprentissage.
 
 L'**état** de chaque niveau (verrouillé / courant / terminé) n'est jamais stocké dans ce
 fichier : il est dérivé de ta progression. `levels.json` reste donc purement du contenu.

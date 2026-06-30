@@ -60,6 +60,20 @@
           "Chaîne In The Mix (excellent prof pour débutants, très visuel)"
         ]
       },
+      "pitfalls": [
+        {
+          "problem": "J'appuie sur les touches de mon clavier et aucun son ne sort.",
+          "fix": "Active le clavier-piano avec Ctrl+T (Cmd+T sur Mac), et surtout ferme le Piano Roll : tant qu'il est ouvert, il capte les touches à la place des sons. Si un plugin « vole » le clavier, reclique sur la fenêtre principale."
+        },
+        {
+          "problem": "Je ne trouve pas où régler le tempo à 170 BPM.",
+          "fix": "Le tempo est en haut de l'écran : clique-glisse vers le haut sur le nombre de BPM (clic droit pour taper une valeur précise). Mets 170 AVANT de poser quoi que ce soit d'autre."
+        },
+        {
+          "problem": "Je suis noyé dans l'interface, je ne sais pas par où commencer.",
+          "fix": "Recette minimale du niveau : tempo à 170 → un seul son dans le Channel Rack → mode PAT pour le faire tourner en boucle. N'essaie rien d'autre tant que ça ne tourne pas."
+        }
+      ],
       "bossFight": "✅ Tu bats le Boss quand : le tempo de ton projet est à 170 BPM, et tu arrives à faire jouer un son en boucle en mode PAT, en sachant retrouver tout seul le Channel Rack, le Piano Roll et la Playlist. Tu n'es plus perdu dans l'interface.",
       "isFinalNode": false
     },
@@ -107,6 +121,20 @@
           "Dogs on Acid (DOA)"
         ]
       },
+      "pitfalls": [
+        {
+          "problem": "Mon break choppé sonne aléatoire et raide, pas du tout groovy.",
+          "fix": "Garde le groove du break d'origine : chope en 3-4 endroits seulement (pas chaque coup), et cale chaque marqueur PILE sur le pic du transitoire (zoome bien). Quantise dur uniquement le kick et le snare, laisse les coups fantômes « comme joués »."
+        },
+        {
+          "problem": "Mes tranches Slicex jouent dans le désordre, ou n'apparaissent pas dans le Piano Roll.",
+          "fix": "Les tranches sont mappées par ordre, en montant depuis une note basse. Utilise le bouton « Dump score to piano roll » de Slicex pour déposer le break note par note, puis réorganise ces notes au lieu de re-chopper."
+        },
+        {
+          "problem": "Même en groove, ça sonne trop quantifié, façon machine.",
+          "fix": "Baisse la quantification à 25-50 %, ajoute du swing (~55 %) et des snares fantômes à faible vélocité (~25 %). C'est l'imperfection contrôlée qui crée le groove jungle, pas la grille parfaite."
+        }
+      ],
       "bossFight": "✅ Tu bats le Boss quand : tu produis une boucle de batterie chopée de 4 mesures, partie d'un vrai break, qui groove et qu'on entend comme intentionnelle. Si tu peux la lancer en boucle et hocher la tête dessus sans grimacer → niveau validé.",
       "isFinalNode": false
     },
@@ -150,6 +178,20 @@
           "Écoute sur un casque ou des enceintes correctes (les petits HP de PC ne reproduisent pas le sub)"
         ]
       },
+      "pitfalls": [
+        {
+          "problem": "Mon sub disparaît complètement sur le téléphone ou les petits haut-parleurs.",
+          "fix": "Une onde sine pure n'a pas d'harmoniques : ajoute une légère saturation/distorsion (idéalement en parallèle) pour qu'on la « devine » sur petits HP. N'augmente PAS juste le volume — le sub se ressent, il ne crie pas."
+        },
+        {
+          "problem": "Mon sub clique ou claque à chaque note.",
+          "fix": "Ouvre les réglages du canal → onglet INS/Envelope, active l'enveloppe de volume et ajoute quelques millisecondes d'Attack et de Release. Ça fait démarrer et finir la note en douceur, sans « pop »."
+        },
+        {
+          "problem": "Je ne sais pas quelle note choisir et ça sonne faux avec la batterie.",
+          "fix": "Prends la fondamentale du morceau, garde la basse dans l'octave la plus grave ET en mono (les graves se diffusent au centre). Déplace-la d'un cran à l'oreille jusqu'à ce que ça « colle ». Vérifie sur l'EQ qu'elle vit vers 35-60 Hz."
+        }
+      ],
       "bossFight": "✅ Tu bats le Boss quand : ton sub se cale sous la batterie sans la rendre brouillonne, et quand tu peux changer la note fondamentale tout en gardant un truc cohérent qui groove. Si tu sens (ou vois sur l'EQ) que ta basse « pousse » bien dans le grave → validé.",
       "isFinalNode": false
     },
@@ -194,6 +236,20 @@
           "Packs de breaks déjà calés (« 170 bpm breaks ») sur Looperman"
         ]
       },
+      "pitfalls": [
+        {
+          "problem": "Quand j'accélère l'Amen à 170, on dirait des chipmunks (tout devient aigu).",
+          "fix": "Étire en préservant la hauteur, ne change pas juste la vitesse de lecture : clic droit sur le clip audio → Sample → « Fit to tempo » (tape 170), ou dans l'onglet SMP du canal choisis un mode de time-stretch."
+        },
+        {
+          "problem": "Ma batterie tourne en boucle sans jamais surprendre.",
+          "fix": "Ajoute un roll de snare (doubles-croches/triolets) sur les 4 derniers temps de chaque phrase de 16 mesures, et une tranche à l'envers juste avant le temps 1. Gross Beat (presets verts « stutter ») fait rolls et reverses en un clic."
+        },
+        {
+          "problem": "Le grain numérique quand j'étire fort me dérange.",
+          "fix": "En Jungle, ce grain est une signature, pas un défaut : assume-le. Pour varier, pitch tes chops de ±1 à 5 demi-tons, et baisse même la qualité/résolution pour un son old-school crunchy."
+        }
+      ],
       "bossFight": "✅ Tu bats le Boss quand : tu peux importer n'importe quel break, le caler à 170, ET produire au moins une transition convaincante (roll, reverse, ou fill) qui annonce un changement. Ta batterie n'est plus une boucle : c'est une performance.",
       "isFinalNode": false
     },
@@ -245,6 +301,20 @@
           "⚠️ Vérifie toujours les licences des samples avant de publier un morceau"
         ]
       },
+      "pitfalls": [
+        {
+          "problem": "Ma reverb noie tout le mix, ça devient flou.",
+          "fix": "Mets reverb et délai sur des pistes d'envoi (sends) dédiées du Mixer, pas en insert sur chaque piste : tu gardes le contrôle et la cohérence. Garde les queues courtes pour ne pas baver sur les transitoires rapides à 170."
+        },
+        {
+          "problem": "Mes nappes/accords rendent le mix boueux.",
+          "fix": "Garde les accords et nappes dans le medium-aigu, JAMAIS dans le grave (grave + accords = boue). Passe-haut tes nappes vers 100-200 Hz pour laisser toute la place au sub et au kick."
+        },
+        {
+          "problem": "Mes voix sonnent juste « posées par-dessus », pas intégrées.",
+          "fix": "Chope-les dans Slicex/Edison et reséquence-les rythmiquement (pitch, reverse, répétitions) comme un break, au lieu de les coller brutes. La voix doit être tissée dans le morceau, pas posée dessus."
+        }
+      ],
       "bossFight": "✅ Tu bats le Boss quand : ta boucle évoque une émotion ou une ambiance identifiable (et pas juste « ça tape »). Si un ami peut écouter et dire « ça sonne planant / sombre / festif » → tu as donné une âme à ta machine. Validé.",
       "isFinalNode": false
     },
@@ -288,6 +358,20 @@
           "Ableton Learning Music (gratuit, dans le navigateur) : explique très bien structure et mesures sans jargon"
         ]
       },
+      "pitfalls": [
+        {
+          "problem": "J'ai une super boucle de 8 mesures mais je n'arrive pas à en faire un morceau.",
+          "fix": "Pose d'abord toute la frise VIDE dans la Playlist : intro → montée → drop → breakdown → 2ᵉ drop → outro. Ensuite tu remplis en AJOUTANT et RETIRANT des éléments sur ce squelette. Coupe sans pitié les passages qui t'ennuient."
+        },
+        {
+          "problem": "Mon 2ᵉ drop devient répétitif, c'est le même que le premier.",
+          "fix": "Le 2ᵉ drop ne doit jamais être un copier-coller : change un break, une basse, ou ajoute une variation. Sers-toi des fills du Niveau 3 pour annoncer chaque changement sur les frontières de 8/16 mesures."
+        },
+        {
+          "problem": "Mon intro est trop courte / mon morceau est dur à mixer pour un DJ.",
+          "fix": "Donne aux DJ une intro rythmique de 16-32 mesures (beat filtré + atmosphère, sans le drop complet), et une outro qui retire les éléments un par un. Ça rend ton morceau « DJ-friendly » et pose l'ambiance."
+        }
+      ],
       "bossFight": "✅ Tu bats le Boss quand : tu as un morceau entier (3-4 min) qu'on peut écouter du début à la fin, avec une intro, au moins un drop, un breakdown et une outro, et qui évolue (pas juste une boucle en boucle). C'est ton premier vrai morceau. 🎉",
       "isFinalNode": false
     },
@@ -328,6 +412,20 @@
           "Chaîne SeamlessR (sound design, quand tu seras prêt)"
         ]
       },
+      "pitfalls": [
+        {
+          "problem": "Le kick et le sub se bagarrent, tout le grave est une bouillie.",
+          "fix": "Décide qui possède le tout-bas (souvent le sub) et qui prend ~80-120 Hz (le kick) : creuse l'EQ de l'un PILE là où tu boostes l'autre. Et/ou sidechain le sub au kick (Fruity Limiter en mode COMP, attaque rapide, release ~100-150 ms)."
+        },
+        {
+          "problem": "Mon mix reste boueux malgré mes réglages d'EQ kick/sub.",
+          "fix": "La boue vit dans le bas-medium 150-500 Hz : passe-haut tout ce qui n'est pas kick/basse (nappes ~100 Hz, charleys ~200 Hz), coupe sous ~30 Hz, et garde tout le grave en MONO."
+        },
+        {
+          "problem": "Mon morceau sonne faible et écrasé comparé aux morceaux pros.",
+          "fix": "Ne pousse pas le limiteur juste pour le volume (ça écrase) : laisse ~-6 dB de marge sur le master et compare en A/B avec un morceau de référence, sur plusieurs systèmes (casque, téléphone, voiture). La loudness vient d'un mix propre, pas d'un limiteur forcé."
+        }
+      ],
       "bossFight": "🏆 Tu as TERMINÉ LE JEU quand : tu as un morceau de Jungle complet et mixé où la grosse caisse et le sub cohabitent proprement, rien ne sature, et qui sonne bien aussi bien sur un haut-parleur de téléphone qu'au casque. Ce morceau, du break choppé au mix final, tu l'as fait entièrement toi-même, à partir de zéro. Félicitations, Producteur. 🎉",
       "isFinalNode": false
     },
